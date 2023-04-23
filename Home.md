@@ -10,7 +10,8 @@ In recent years, the demand for international products has grown significantly, 
 ShipShare is a revolutionary platform that provides an affordable solution for international shipping by leveraging group buying power. The platform enables consumers to join a group with other members to purchase and share the cost of international shipping. 
 
 Traditionally, when individuals want to purchase goods from abroad, they have to find a shipping company to deliver the goods to the US, which can be very costly. For instance, the shipping cost for one kilogram of goods from China to the US is approximately $50. However, with ShipShare, consumers can combine their shipments with others and share the shipping cost, resulting in a substantial reduction in individual shipping expenses. Then they just need to pay around $5 per kilogram of goods.
-![intro_pic](/public/intro_pics/background.png)
+
+![background](https://user-images.githubusercontent.com/98251609/233869714-0630f04b-7027-493e-8107-d01360709b65.png)
 
 
 ### For Buyers -- Experience Hassle-Free International Shopping with ShipShare
@@ -25,8 +26,8 @@ Our platform offers a one-stop shop for all your shipping requirements, providin
 - Our **Community** forum is an excellent place for sharing your shopping experience and connecting with other like-minded individuals. 
 
 With ShipShare, you can enjoy all the benefits of international shopping without the headache of high shipping costs and confusing logistics. Join us today and experience a new world of hassle-free international shopping!
-![buyer](/public/intro_pics/buyer_mode.png)
 
+<img width="1512" alt="buyer_mode" src="https://user-images.githubusercontent.com/98251609/233869728-a06f118d-233d-4594-a3f6-5746e5c1f152.png">
 
 ### For Merchants -- Streamline Your Shipping Processes with ShipShare
 Attention all shipping companies and merchants! Are you tired of the hassle and stress of managing your shipping operations? Look no further than ShipShare! Our platform offers a complete solution to streamline your shipping processes and grow your business.
@@ -38,11 +39,12 @@ Attention all shipping companies and merchants! Are you tired of the hassle and 
 - In addition, our **Community** forum provides a platform for you to interact with Buyers, solve their problems, and understand their needs. By participating in this forum, you can stay ahead of the game and ensure your customers are satisfied with your service.
 
 Join ShipShare today and experience the benefits of a streamlined, efficient, and profitable shipping operation.
-![merchant](/public/intro_pics/merchant_mode.png)
+<img width="1511" alt="merchant_mode" src="https://user-images.githubusercontent.com/98251609/233869736-676bd253-c695-417d-87e9-1bf992cb260b.png">
 
 
 ## How It Works 
-![how_it_works](/public/intro_pics/how_it_works.png)
+
+![how_it_works](https://user-images.githubusercontent.com/98251609/233869739-2d5fe6e2-73a3-4760-beac-69aa3ddf2648.png)
 
 
 ## Stacks
@@ -51,7 +53,8 @@ Join ShipShare today and experience the benefits of a streamlined, efficient, an
 - Back-End Dev: Node.js, and Express
 - Database: MongoDB
 - Cloud Server: Render
-![stacks](/public/intro_pics/stacks.png)
+
+![stacks](https://user-images.githubusercontent.com/98251609/233869756-acbd31ff-685d-4d57-ab22-539ee80f5248.png)
 
 ## UML Diagram
 ![UML_Diagram](https://user-images.githubusercontent.com/98251609/233861498-03193786-6eaf-4521-bad5-69ddf553d907.png)
