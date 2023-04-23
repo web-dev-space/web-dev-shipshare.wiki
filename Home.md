@@ -9,7 +9,7 @@ In recent years, the demand for international products has grown significantly, 
 
 ShipShare is a revolutionary platform that provides an affordable solution for international shipping by leveraging group buying power. The platform enables consumers to join a group with other members to purchase and share the cost of international shipping. 
 
-Traditionally, when individuals want to purchase goods from abroad, they have to find a shipping company to deliver the goods to the US, which can be very costly. For instance, the shipping cost for one kilogram of goods from China to the US is approximately $50. However, with ShipShare, consumers can combine their shipments with others and share the shipping cost, resulting in a substantial reduction in individual shipping expenses. Then they just need to pay around $5 per kilogram of goods.
+Traditionally, when individuals want to purchase goods from abroad, they have to find a shipping company to deliver the goods to the US, which can be very costly. For instance, the shipping cost for one kilogram of goods from China to the US is approximately $50. However, with ShipShare, consumers can combine their shipments with others and share the shipping cost, resulting in a substantial reduction in individual shipping expenses. 
 
 ![background](https://user-images.githubusercontent.com/98251609/233869714-0630f04b-7027-493e-8107-d01360709b65.png)
 
