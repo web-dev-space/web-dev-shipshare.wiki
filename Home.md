@@ -56,6 +56,4 @@ Join ShipShare today and experience the benefits of a streamlined, efficient, an
 
 ![stacks](https://user-images.githubusercontent.com/98251609/233869756-acbd31ff-685d-4d57-ab22-539ee80f5248.png)
 
-## UML Diagram
-![UML_Diagram](https://user-images.githubusercontent.com/98251609/233861498-03193786-6eaf-4521-bad5-69ddf553d907.png)
 
